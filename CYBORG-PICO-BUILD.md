@@ -22,7 +22,7 @@
 * ノブ　1個
 * LEDテープ　1個
 * メカニカルスイッチ　6個
-* スイッチキャップ　6個
+* キーキャップ　6個
 * スイッチソケット　6個
 * ゴム足　4個
 
@@ -51,3 +51,33 @@ RPI-RP2というドライブが接続されますので、そこへUF2ファイ�
 <img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6019_result.jpg" width="500px">  
 
 ### ５．スイッチソケットのはんだ付け
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6020_result.jpg" width="500px">  
+
+スイッチソケットをはんだ付けします。  
+ハンダゴテを2秒当て、はんだを流し込むようにはんだ付けするとキレイにはんだ付けすることができます。
+
+### ６．ロータリエンコーダの取り付け
+トッププレート（穴の空いた基板）、3.5mmスペーサー、メイン基板（ICをはんだ付けした基板）、ネジ、ナット、で仮組みをします。
+トッププレートにエンコーダを取り付け、ネジ締めします。（エンコーダのピンを水辺に曲げておくとはんだ付けしやすいです）  
+基板のパターンとエンコーダの足を合わせてはんだ付けします。
+
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6120.jpg" width="500px">  
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6121.jpg" width="500px">  
+
+### ７．ボトムプレートの取り付け  
+６で仮組みしたネジ、ナットを取り外し、本組みをします。  
+下から順にネジ、ボトムプレート、5mmスペーサー、メイン基板、3mmスペーサー、トッププレート、ナットとなるように組み立てます。  
+この段階では緩くネジを締めてください。  
+
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6122.jpg" width="500px">  
+
+### ８．スイッチの取り付け 
+全てのスイッチがソケットにハマったら４隅のネジをしっかり締めてください。
+
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6122.jpg" width="500px"> 
+
+### ９．完成
+キーキャップ、ノブ、ゴム足を取り付けて完成です。  
+
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6124.jpg" width="500px"> 
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6126.jpg" width="500px"> 
