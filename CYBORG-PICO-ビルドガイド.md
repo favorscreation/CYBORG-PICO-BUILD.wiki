@@ -1,5 +1,6 @@
 # CYBORG PICO ビルドガイドへようこそ！
-完成までガイドさせていただきますので、よろしくお願いします！
+完成までガイドさせていただきますので、よろしくお願いします！  
+  
 ### # ０．必要な道具
 * PC
 * type-Cケーブル
@@ -24,3 +25,17 @@
 * スイッチキャップ　6個
 * スイッチソケット　6個
 * ゴム足　4個
+
+### ２．RP2040 ZEROをはんだ付けする
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6014_result.jpg" width="500px">  
+
+画像のように、ICが表になるよう基板上に置き、全てのIO端子をはんだ付けします。  
+基板の表裏、ICの表裏に注意してください。一度はんだ付けをすると取り外すことが難しくなります。  
+510Ω抵抗（RGBLEDのプルアップ抵抗）のプリントがありますが、今回は使用しません。
+
+### ３．LEDテープをはんだ付けする
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6018_result.jpg" width="500px">  
+
+画像のようにLEDテープを貼り付けはんだ付けします。  
+LEDテープには向きがありますので注意してください。  
+５V同士、GND同士が接する向きで貼り付けてください。
