@@ -80,4 +80,10 @@ RPI-RP2というドライブが接続されますので、そこへUF2ファイ�
 キーキャップ、ノブ、ゴム足を取り付けて完成です。  
 
 <img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6124.jpeg" width="500px"> 
-<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6126.jpeg" width="500px"> 
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6126.jpeg" width="500px">   
+
+キーのアサインは
+[CyborgRemapper](https://favorscreation.github.io/kb-setup/)
+から変更することができます。
+
+以上で完成です！
