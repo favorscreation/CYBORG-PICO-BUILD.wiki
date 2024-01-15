@@ -74,10 +74,10 @@ RPI-RP2というドライブが接続されますので、そこへUF2ファイ�
 ### ８．スイッチの取り付け 
 全てのスイッチがソケットにハマったら４隅のネジをしっかり締めてください。
 
-<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6123.jpg" width="500px"> 
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6123.jpeg" width="500px"> 
 
 ### ９．完成
 キーキャップ、ノブ、ゴム足を取り付けて完成です。  
 
-<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6124.jpg" width="500px"> 
-<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6126.jpg" width="500px"> 
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6124.jpeg" width="500px"> 
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6126.jpeg" width="500px"> 
