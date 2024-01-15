@@ -39,3 +39,9 @@
 画像のようにLEDテープを貼り付けはんだ付けします。  
 LEDテープには向きがありますので注意してください。  
 ５V同士、GND同士が接する向きで貼り付けてください。
+
+
+### ファームウェアの書き込み
+こちらからファームウェア（UF2ファイル）をダウンロードします。
+[Download](https://github.com/favorscreation/CYBORG-PICO-BUILD/releases/download/v1/cyborg_pico.ino.uf2)  
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6019_result.jpg" width="500px">  
