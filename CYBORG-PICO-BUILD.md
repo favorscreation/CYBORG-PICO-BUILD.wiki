@@ -41,7 +41,13 @@ LEDテープには向きがありますので注意してください。
 ５V同士、GND同士が接する向きで貼り付けてください。
 
 
-### ファームウェアの書き込み
+### ４．ファームウェアの書き込み
 こちらからファームウェア（UF2ファイル）をダウンロードします。
 [Download](https://github.com/favorscreation/CYBORG-PICO-BUILD/releases/download/v1/cyborg_pico.ino.uf2)  
+RP2040のBOOTボタンを押しながらPCとケーブルで接続します。  
+RPI-RP2というドライブが接続されますので、そこへUF2ファイルをドラッグアンドドロップします。  
+正しく書き込まれるとLEDが点灯しますので、確認後切断します。  
+
 <img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/IMG_6019_result.jpg" width="500px">  
+
+### ５．スイッチソケットのはんだ付け
