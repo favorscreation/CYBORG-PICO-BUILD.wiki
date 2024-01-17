@@ -42,8 +42,10 @@ LEDテープには向きがありますので注意してください。
 
 
 ### ４．ファームウェアの書き込み
-こちらからファームウェア（UF2ファイル）をダウンロードします。
-[Download](https://github.com/favorscreation/CYBORG-PICO-BUILD/releases/download/v1/cyborg_pico.ino.uf2)  
+右のリンクからファームウェア（UF2ファイル）をダウンロードします。
+[Download](https://github.com/favorscreation/CYBORG-PICO-BUILD/raw/main/uf2/cyborg_pico_B.uf2)  
+> エンコーダの型番によって動作が反転する場合がありますので、その場合は[こちら](https://github.com/favorscreation/CYBORG-PICO-BUILD/raw/main/uf2/cyborg_pico_A.uf2)のUF2ファイルを使用してください。
+
 RP2040のBOOTボタンを押しながらPCとケーブルで接続します。  
 RPI-RP2というドライブが接続されますので、そこへUF2ファイルをドラッグアンドドロップします。  
 正しく書き込まれるとLEDが点灯しますので、確認後切断します。  
