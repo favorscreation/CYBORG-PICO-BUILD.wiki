@@ -89,3 +89,7 @@ RPI-RP2というドライブが接続されますので、そこへUF2ファイ�
 から変更することができます。
 
 以上で完成です！
+
+操作方法や設定方法は以下の画像をご参照ください。
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/Manual1.png" width="1000px"> 
+<img src="https://raw.githubusercontent.com/favorscreation/CYBORG-PICO-BUILD/main/Images/Manual2.png" width="1000px"> 
